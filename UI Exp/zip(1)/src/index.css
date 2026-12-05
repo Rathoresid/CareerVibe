@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-careervibe-orange: #FF6B35;
+  --color-careervibe-orange-dark: #E85D2A;
+  --color-careervibe-orange-light: #FFF7F2;
+  --color-careervibe-green: #22C55E;
+  --color-careervibe-blue: #3B82F6;
+  --color-careervibe-purple: #8B5CF6;
+  --color-careervibe-amber: #F59E0B;
+  --color-careervibe-surface: #F9FAFB;
+  --color-careervibe-border: #E5E7EB;
+  --color-careervibe-text-primary: #111827;
+  --color-careervibe-text-secondary: #374151;
+  --color-careervibe-text-tertiary: #6B7280;
+
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #FFFFFF;
+  color: #111827;
+}

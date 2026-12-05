@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Register - CareerVibe</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&amp;family=Manrope:wght@400;600;700;800&amp;family=Hanken+Grotesk:wght@400;500;600&amp;family=JetBrains+Mono&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "on-error-container": "#ffdad6",
+                "on-primary-container": "#00423b",
+                "background": "#0b0f15",
+                "secondary-fixed": "#6ffbbe",
+                "outline-variant": "#3c4947",
+                "tertiary-container": "#989bff",
+                "on-tertiary-fixed-variant": "#2f2ebe",
+                "on-background": "#dfe2eb",
+                "on-secondary-container": "#00311f",
+                "surface-container-high": "#262a31",
+                "surface": "#10141a",
+                "surface-container-lowest": "#0a0e14",
+                "tertiary-fixed-dim": "#c0c1ff",
+                "secondary": "#4edea3",
+                "inverse-on-surface": "#2d3137",
+                "secondary-container": "#00a572",
+                "primary": "#00e599",
+                "secondary-fixed-dim": "#4edea3",
+                "primary-fixed-dim": "#4fdbc8",
+                "on-tertiary-container": "#1f1ab3",
+                "surface-bright": "#353940",
+                "surface-tint": "#4fdbc8",
+                "on-surface-variant": "#bbcac6",
+                "error": "#ffb4ab",
+                "on-secondary": "#003824",
+                "on-secondary-fixed": "#002113",
+                "on-primary-fixed-variant": "#005048",
+                "primary-fixed": "#71f8e4",
+                "surface-container-low": "#181c22",
+                "tertiary-fixed": "#e1e0ff",
+                "tertiary": "#c0c1ff",
+                "on-tertiary-fixed": "#07006c",
+                "on-surface": "#dfe2eb",
+                "surface-dim": "#10141a",
+                "primary-container": "#14b8a6",
+                "surface-container-highest": "#31353c",
+                "surface-variant": "#31353c",
+                "on-primary": "#003731",
+                "inverse-primary": "#006b5f",
+                "on-tertiary": "#1000a9",
+                "inverse-surface": "#dfe2eb",
+                "surface-container": "#14181f",
+                "on-error": "#690005",
+                "outline": "#859490",
+                "on-primary-fixed": "#00201c",
+                "error-container": "#93000a",
+                "on-secondary-fixed-variant": "#005236"
+        },
+        "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+        },
+        "spacing": {},
+        "fontFamily": {
+                "headline": [
+                        "Fraunces", "serif"
+                ],
+                "display": [
+                        "Fraunces", "serif"
+                ],
+                "body": [
+                        "Hanken Grotesk", "sans-serif"
+                ],
+                "label": [
+                        "Jetbrains Mono", "monospace"
+                ]
+        },
+        "fontSize": {}
+},
+    },
+  }</script>
+<style>
+        body {
+            background-color: #0b0f15;
+            background-image: 
+                linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+        .glass-panel {
+            background: rgba(28, 32, 38, 0.4);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .glow-input:focus-within {
+            box-shadow: 0 0 20px rgba(0, 229, 153, 0.15);
+            border-color: #00e599;
+        }
+        .ai-gradient-text {
+            color: #00e599; 
+            text-shadow: 0 0 20px rgba(0, 229, 153, 0.4);
+        }
+        .primary-gradient-btn {
+            background: #00e599;
+            color: #002113;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .primary-gradient-btn:hover {
+            box-shadow: 0 0 20px rgba(0, 229, 153, 0.4);
+            transform: translateY(-1px);
+            background: #20f5ac;
+        }
+        .glow-input {
+            background-color: #14181f !important;
+        }
+        .glow-input label {
+            color: #bbcac6 !important;
+        }
+        .glow-input input::placeholder {
+            color: #9ca3af !important; 
+        }
+        </style>
+</head>
+<body class="bg-background text-on-background font-body min-h-screen flex flex-col md:flex-row antialiased selection:bg-primary/30 selection:text-primary-fixed">
+<!-- Left Panel (Brand/Marketing) - Hidden on Mobile -->
+<div class="hidden md:flex md:w-1/2 relative flex-col p-12 lg:p-20 overflow-hidden border-r border-outline-variant/20 bg-gradient-to-b from-[#14b8a6] to-[#064e3b] justify-center">
+<!-- Abstract AI Background Glows -->
+<div class="absolute top-0 left-0 w-[600px] h-[600px] bg-primary/10 rounded-full blur-[120px] -translate-x-1/2 -translate-y-1/2 pointer-events-none"></div>
+<div class="absolute bottom-0 right-0 w-[800px] h-[800px] bg-[#00423b]/30 rounded-full blur-[150px] translate-x-1/3 translate-y-1/3 pointer-events-none"></div>
+<div class="relative z-10 flex items-center gap-3 absolute top-12 lg:top-20">
+<div class="w-10 h-10 bg-primary rounded flex items-center justify-center overflow-hidden"><span class="material-symbols-outlined text-on-primary text-2xl">flare</span></div>
+<span class="font-body font-bold text-2xl tracking-tight text-white">CareerVibe</span>
+</div>
+<div class="relative z-10 max-w-lg my-auto pt-16 mt-12">
+<h1 class="font-headline text-5xl lg:text-6xl font-black leading-tight mb-8 text-white">
+                Your <br/><span class="text-[#00e599] drop-shadow-[0_0_15px_rgba(0,229,153,0.3)]">Sophisticated<br/>Co-pilot</span> for<br/>professional growth.
+            </h1>
+<p class="text-white/80 text-lg leading-relaxed mb-16">
+                Join thousands of professionals using AI-driven insights to accelerate their careers, optimize their resumes, and discover untrapped opportunities.
+            </p>
+<div class="space-y-8">
+<div class="flex items-start gap-5">
+<div class="w-12 h-12 rounded-full bg-surface-container-high/40 flex items-center justify-center border border-white/10 shrink-0">
+<svg class="w-6 h-6 text-[#00e599]" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</div>
+<div>
+<h3 class="font-body font-bold text-white text-lg mb-1">Instant AI Resume Analysis</h3>
+<p class="text-base text-white/70">Deep dive into your experience to uncover hidden skills.</p>
+</div>
+</div>
+<div class="flex items-start gap-5">
+<div class="w-12 h-12 rounded-full bg-surface-container-high/40 flex items-center justify-center border border-white/10 shrink-0">
+<svg class="w-6 h-6 text-[#00e599]" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</div>
+<div>
+<h3 class="font-body font-bold text-white text-lg mb-1">Personalized Job Matches</h3>
+<p class="text-base text-white/70">Get connected with roles that fit your exact skill trajectory.</p>
+</div>
+</div>
+<div class="flex items-start gap-5">
+<div class="w-12 h-12 rounded-full bg-surface-container-high/40 flex items-center justify-center border border-white/10 shrink-0">
+<svg class="w-6 h-6 text-[#00e599]" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M13 10V3L4 14h7v7l9-11h-7z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</div>
+<div>
+<h3 class="font-body font-bold text-white text-lg mb-1">Skill Gap Roadmap</h3>
+<p class="text-base text-white/70">Personalized learning paths to reach your next career milestone.</p>
+</div>
+</div></div>
+</div>
+</div>
+<!-- Right Panel (Registration Form) -->
+<div class="w-full md:w-1/2 flex items-center justify-center p-6 sm:p-12 lg:p-24 relative bg-background/80 backdrop-blur-sm pt-32">
+<!-- Mobile Logo (visible only on small screens) -->
+<div class="absolute top-6 left-6 flex items-center gap-2 md:hidden">
+<div class="w-8 h-8 bg-primary rounded flex items-center justify-center overflow-hidden">
+<img alt="CareerVibe Logo" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0uiZxw1sYm93J2mA478_ER_ZkQ9LeE3YRXkmmoD2cHNdZgObmsWciLQ9_QFC2u3Wv8VnOIqR2Fhah3TADVAY9xrQU1envJ47blzU1Z2w-YcVoARU6ZpFJjvpukaWhRxRPFlcuSWpMrQZQgSUuc1ThDIzAAvKi0SKORTPxH8hmtCl4Oe9WsFFmy-DukQpERd7trqHfVKhts1iaMDUQcpBVRJDcrxA-P6tADcftioYthX28GZjKVwB7oVv"/>
+</div>
+<span class="font-body font-bold text-xl tracking-tight text-on-surface">CareerVibe</span>
+</div>
+<div class="w-full max-w-md">
+<div class="text-center mb-12">
+<h2 class="font-body text-4xl font-bold text-on-surface mb-3 tracking-tight">Create Account</h2>
+<p class="text-on-surface-variant text-base">Start your journey to a better career.</p>
+</div>
+<!-- Social Signup -->
+<button class="w-full flex items-center justify-center gap-3 bg-white hover:bg-gray-50 text-[#1f2937] font-semibold py-4 px-4 rounded-lg border border-gray-200 shadow-[0_1px_3px_rgba(0,0,0,0.2)] transition-all duration-200 mb-8"><svg aria-hidden="true" class="w-5 h-5" viewbox="0 0 24 24">
+<path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"></path>
+<path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"></path>
+<path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"></path>
+<path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"></path>
+</svg> Sign up with Google</button>
+<!-- Divider -->
+<div class="flex items-center my-10">
+<div class="flex-grow border-t border-outline-variant/30"></div>
+<span class="px-4 text-xs text-on-surface-variant/60 font-label uppercase tracking-[0.2em]">OR</span>
+<div class="flex-grow border-t border-outline-variant/30"></div>
+</div>
+<!-- Registration Form -->
+<form class="space-y-6" onsubmit="event.preventDefault();">
+<div class="relative group glow-input bg-surface-container rounded-lg border border-outline-variant/30 transition-all duration-300">
+<div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-on-surface-variant/50 group-focus-within:text-primary transition-colors">person</span>
+</div>
+<input class="block w-full pl-12 pr-4 py-4 bg-transparent border-none text-on-surface focus:ring-0 focus:outline-none peer font-label placeholder-on-surface-variant/80" id="fullName" name="fullName" placeholder="Full Name" required="" type="text"/>
+<label class="absolute left-12 -top-2.5 bg-surface-container px-1 text-xs font-label text-on-surface-variant transition-all peer-placeholder-shown:text-base peer-placeholder-shown:top-4 peer-placeholder-shown:text-on-surface-variant/50 peer-focus:-top-2.5 peer-focus:text-xs peer-focus:text-primary" for="fullName">
+                        Full Name
+                    </label>
+</div>
+<div class="relative group glow-input bg-surface-container rounded-lg border border-outline-variant/30 transition-all duration-300">
+<div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-on-surface-variant/50 group-focus-within:text-primary transition-colors">mail</span>
+</div>
+<input class="block w-full pl-12 pr-4 py-4 bg-transparent border-none text-on-surface focus:ring-0 focus:outline-none peer font-label placeholder-on-surface-variant/80" id="email" name="email" placeholder="Email Address" required="" type="email"/>
+<label class="absolute left-12 -top-2.5 bg-surface-container px-1 text-xs font-label text-on-surface-variant transition-all peer-placeholder-shown:text-base peer-placeholder-shown:top-4 peer-placeholder-shown:text-on-surface-variant/50 peer-focus:-top-2.5 peer-focus:text-xs peer-focus:text-primary" for="email">
+                        Email Address
+                    </label>
+</div>
+<div class="relative group glow-input bg-surface-container rounded-lg border border-outline-variant/30 transition-all duration-300">
+<div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-on-surface-variant/50 group-focus-within:text-primary transition-colors">lock</span>
+</div>
+<input class="block w-full pl-12 pr-12 py-4 bg-transparent border-none text-on-surface focus:ring-0 focus:outline-none peer font-label placeholder-on-surface-variant/80" id="password" name="password" placeholder="Password" required="" type="password"/>
+<label class="absolute left-12 -top-2.5 bg-surface-container px-1 text-xs font-label text-on-surface-variant transition-all peer-placeholder-shown:text-base peer-placeholder-shown:top-4 peer-placeholder-shown:text-on-surface-variant/50 peer-focus:-top-2.5 peer-focus:text-xs peer-focus:text-primary" for="password">
+                        Password
+                    </label>
+<button class="absolute inset-y-0 right-0 pr-4 flex items-center text-on-surface-variant/50 hover:text-on-surface transition-colors" type="button">
+<span class="material-symbols-outlined text-sm">visibility_off</span>
+</button>
+</div>
+<div class="relative group glow-input bg-surface-container rounded-lg border border-outline-variant/30 transition-all duration-300">
+<div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-on-surface-variant/50 group-focus-within:text-primary transition-colors">lock_reset</span>
+</div>
+<input class="block w-full pl-12 pr-12 py-4 bg-transparent border-none text-on-surface focus:ring-0 focus:outline-none peer font-label placeholder-on-surface-variant/80" id="confirmPassword" name="confirmPassword" placeholder="Confirm Password" required="" type="password"/>
+<label class="absolute left-12 -top-2.5 bg-surface-container px-1 text-xs font-label text-on-surface-variant transition-all peer-placeholder-shown:text-base peer-placeholder-shown:top-4 peer-placeholder-shown:text-on-surface-variant/50 peer-focus:-top-2.5 peer-focus:text-xs peer-focus:text-primary" for="confirmPassword">
+                        Confirm Password
+                    </label>
+</div>
+<button class="w-full primary-gradient-btn font-body font-bold text-lg py-4 px-4 rounded-lg mt-8 flex items-center justify-center gap-2" type="submit">
+                    Create Account
+                    <span class="material-symbols-outlined text-base">arrow_forward</span>
+</button>
+</form>
+<div class="mt-10 text-center">
+<p class="text-on-surface-variant text-base">
+                    Already have an account? 
+                    <a class="text-primary hover:text-primary-fixed font-semibold transition-colors ml-1" href="#">Sign In</a>
+</p>
+</div>
+<div class="mt-16 text-center">
+<p class="text-sm text-on-surface-variant/60">
+                    By creating an account, you agree to our 
+                    <a class="underline hover:text-on-surface transition-colors" href="#">Terms of Service</a> and 
+                    <a class="underline hover:text-on-surface transition-colors" href="#">Privacy Policy</a>.
+                </p>
+</div>
+</div>
+</div>
+</body></html>
